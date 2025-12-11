@@ -6,7 +6,7 @@ O Sistema de Vigilância de Fatores de Risco Comportamentais (BRFSS) é uma pesq
 
 https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset
 
-![imagem](imagems/diabetes.jpg)
+![imagem](imagens/diabetes.jpg)
 
 ## Organização do projeto
 
